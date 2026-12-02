@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#08080D"/>
+  <rect x="330" y="45" width="540" height="660" rx="22" fill="#11111A" stroke="#9B72FF" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="600" cy="340" r="200" fill="url(#pglow)"/>
+  <polygon points="600,150 760,430 440,430" stroke="#9B72FF" stroke-width="3" fill="#6C3BFF" fill-opacity="0.16"/>
+  <circle cx="600" cy="315" r="78" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="380" y="120" fill="#9B72FF" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="5">SAMPLE EVENT POSTER</text>
+  <text x="380" y="535" fill="#FFFFFF" font-family="sans-serif" font-size="48" font-weight="800" letter-spacing="2">AETHER</text>
+  <text x="380" y="582" fill="#C5C5D0" font-family="sans-serif" font-size="24" font-weight="500" letter-spacing="6">TECH SUMMIT</text>
+  <rect x="380" y="618" width="220" height="6" rx="3" fill="#6C3BFF"/>
+  <text x="380" y="660" fill="#9292A3" font-family="sans-serif" font-size="16">RYVOJEX POSTER DESIGN SAMPLE</text>
+  <defs>
+    <radialGradient id="pglow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 340) rotate(90) scale(200)">
+      <stop stop-color="#6C3BFF" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#08080D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

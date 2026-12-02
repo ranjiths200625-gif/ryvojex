@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#08080D"/>
+  <circle cx="600" cy="300" r="260" fill="#6C3BFF" fill-opacity="0.22"/>
+  <rect x="110" y="85" width="980" height="410" rx="22" fill="#11111A" stroke="#9B72FF" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="600" cy="290" r="64" fill="#6C3BFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="582,258 634,290 582,322" fill="#FFFFFF"/>
+  <rect x="110" y="520" width="980" height="145" rx="18" fill="#11111A" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="150" y="550" width="240" height="28" rx="6" fill="#6C3BFF"/>
+  <rect x="405" y="550" width="320" height="28" rx="6" fill="#9B72FF" fill-opacity="0.7"/>
+  <rect x="740" y="550" width="310" height="28" rx="6" fill="#6C3BFF" fill-opacity="0.5"/>
+  <rect x="210" y="595" width="460" height="24" rx="6" fill="#C5C5D0" fill-opacity="0.25"/>
+  <rect x="690" y="595" width="280" height="24" rx="6" fill="#9B72FF" fill-opacity="0.35"/>
+  <line x1="540" y1="530" x2="540" y2="655" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="600" y="455" text-anchor="middle" fill="#C5C5D0" font-family="sans-serif" font-size="18" letter-spacing="4">SAMPLE CINEMATIC REEL EDIT • RYVOJEX</text>
+</svg>
